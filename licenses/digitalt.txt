@@ -1,3 +1,6 @@
+TinderboxSans is a modified version of Digitalt, subset to printable ASCII and
+converted to an MSDF atlas. It is distributed under the SIL Open Font License 1.1.
+
 Copyright (c) 2016, gluk ( www.glukfonts.pl | gluksza@wp.pl ),
 with Reserved Font Name Digitalt.
 
